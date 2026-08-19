@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goldie Aesthetics | Luxury Nail Studio & Academy</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --black: #000000;
+            --white: #FFFFFF;
+            --beige: #E8D8C3;
+            --cream: #F6F1EB;
+            --gold: #D4AF37;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--cream);
+            color: var(--black);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: var(--black);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo-group {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            line-height: 0.9;
+        }
+
+        .est-text-container {
+            width: 100%;
+            height: 20px;
+            position: relative;
+            overflow: hidden;
+            margin-top: -2px;
+        }
+
+        .est-text {
+            color: var(--beige);
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            display: inline-block;
+            animation: slideEst 8s linear infinite;
+        }
+
+        @keyframes slideEst {
+            0% { transform: translateX(110%); }
+            100% { transform: translateX(-110%); }
+        }
+
+        .menu-icon {
+            display: block; 
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .menu-icon:hover {
+            color: var(--beige);
+        }
+
+        .back-nav-container {
+            padding: 30px 8% 0;
+            max-width: 1400px;
+            margin: 0 auto;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .back-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold);
+            font-weight: 600;
+            transition: var(--transition);
+            padding: 5px 0;
+        }
+
+        .back-btn:hover {
+            color: var(--black);
+            transform: translateX(-5px);
+        }
+
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--black);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            transform: translateX(100%);
+            transition: var(--transition);
+        }
+
+        .mobile-overlay.active {
+            transform: translateX(0);
+        }
+
+        .mobile-overlay .close-btn {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            font-size: 2.5rem;
+            color: var(--white);
+            cursor: pointer;
+        }
+
+        .mobile-overlay a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 1.6rem;
+            margin: 12px 0;
+            font-family: 'Playfair Display', serif;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+        }
+
+        .mobile-overlay a:hover {
+            color: var(--beige);
+        }
+
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://lh3.googleusercontent.com/d/1JMe2SD4tJvTWDfNOhtCES2Vo204OiQns') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 20px;
+        }
+
+        .page-container {
+            padding: 50px 8% 80px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: var(--beige);
+            color: var(--black);
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: var(--black);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: var(--transition);
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--beige);
+        }
+
+        .price-list p {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+            padding-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            aspect-ratio: 1/1;
+            overflow: hidden;
+            border-radius: 8px;
+            background: #eee;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+            display: block;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        #testimonial-popup {
+            position: fixed;
+            bottom: 25px;
+            left: 25px; 
+            width: auto;
+            max-width: 200px; 
+            background: var(--white);
+            padding: 10px 15px; 
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            z-index: 999;
+            border-left: 4px solid var(--beige);
+            transform: translateY(150%) scale(0.8);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            pointer-events: none;
+        }
+
+        #testimonial-popup.active {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .checkout-container {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            max-width: 450px;
+            margin: 0 auto;
+            border: 1px solid #eee;
+        }
+
+        .automated-acc-box {
+            background: #fafafa;
+            border: 2px dashed var(--beige);
+            padding: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 20px 0;
+        }
+
+        .invoice-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.05);
+        }
+
+        .whatsapp-share-btn {
+            background: #25D366;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .whatsapp-share-btn:hover {
+            background: #128C7E;
+            transform: scale(1.02);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            font-family: inherit;
+            outline: none;
+        }
+
+        .form-section-header {
+            margin: 30px 0 15px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid var(--beige);
+            padding-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .faq-item {
+            background: var(--white);
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(232, 216, 195, 0.4);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+        }
+
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            background: #fdfdfd;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 20px 25px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            .page-container { padding: 40px 5% 60px; }
+            .form-row { grid-template-columns: 1fr; }
+            .gallery-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 10px; 
+            }
+            #testimonial-popup { left: 15px; bottom: 15px; max-width: 160px; }
+            .back-nav-container { padding: 20px 5% 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-group" onclick="navigateTo('home')">
+            <div class="logo">Goldie Aesthetics</div>
+            <div class="est-text-container">
+                <span class="est-text">Est. Since 2023</span>
+            </div>
+        </div>
+        <div class="menu-icon" onclick="toggleMobileMenu()">☰</div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="close-btn" onclick="toggleMobileMenu()">×</div>
+        <a onclick="navigateTo('home')">Home</a>
+        <a onclick="navigateTo('booking')">Booking</a>
+        <a onclick="navigateTo('services')">Services</a>
+        <a onclick="navigateTo('gallery')">Gallery</a>
+        <a onclick="navigateTo('training')">Training</a>
+        <a onclick="navigateTo('about')">About</a>
+        <a onclick="navigateTo('contact')">Contact</a>
+    </div>
+
+    <!-- Floating Testimonial Toast -->
+    <div id="testimonial-popup">
+        <div style="color:var(--beige); font-size:1.2rem; font-family:'Playfair Display';">“</div>
+        <p id="popup-text" style="font-size:0.7rem; font-style:italic; line-height:1.4; margin-bottom:5px;"></p>
+        <p id="popup-author" style="font-weight:700; font-size:0.55rem; text-transform:uppercase; color:var(--beige);"></p>
+    </div>
+
+    <main id="main-content"></main>
+
+    <footer style="background:var(--black); color:var(--white); padding:60px 8% 20px; text-align:center;">
+        <span class="logo" style="font-size:1.8rem; display:block; margin-bottom:20px;">Goldie Aesthetics</span>
+        <div style="margin-bottom:40px;">
+            <a onclick="navigateTo('home')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">Home</a>
+            <a onclick="navigateTo('booking')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">Booking</a>
+            <a onclick="navigateTo('services')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">Services</a>
+            <a onclick="navigateTo('training')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">Training</a>
+            <a onclick="navigateTo('about')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">About</a>
+            <a onclick="navigateTo('contact')" style="color:white; cursor:pointer; margin:0 10px; font-size:0.75rem; text-transform:uppercase; opacity:0.6;">Contact</a>
+        </div>
+        <div style="font-size:0.7rem; opacity:0.3; border-top:1px solid rgba(255,255,255,0.1); padding-top:20px;">
+            © 2026 Goldie Aesthetics. Lagos Mainland's Premier Luxury Nail Studio & Academy.
+        </div>
+    </footer>
+
+    <script>
+        const mainlandTestimonials = [
+            { text: "Goldie nailed my set! The attention to detail is insane.", author: "Toke, Yaba" },
+            { text: "Best acrylic set I've had in Lagos. Hygiene is 100%.", author: "Chiamaka, Surulere" },
+            { text: "The BIAB here lasts forever. Totally worth the price.", author: "Funke, Ikeja" },
+            { text: "Professional, timely, and the studio is so aesthetic.", author: "Blessing, Akoka" },
+            { text: "The environment is so calm and professional.", author: "Grace, Ikeja GRA" },
+            { text: "Her nail art skills are unmatched. Pure art!", author: "Ranti, Ogba" },
+            { text: "The pedicure section is heaven. I almost slept off!", author: "Ebele, Surulere" },
+            { text: "Super neat and long-lasting set.", author: "Morayo, Gbagada" }
+        ];
+
+        let testimonialIndex = 0;
+        let testimonialInterval;
+        let countdownInterval;
+        let currentBookingData = {};
+
+        function getBookedSlots() {
+            try {
+                return JSON.parse(localStorage.getItem('goldie_booked_slots')) || [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveBookedSlot(date, time) {
+            const slots = getBookedSlots();
+            slots.push({ date, time });
+            localStorage.setItem('goldie_booked_slots', JSON.stringify(slots));
+        }
+
+        function timeToMinutes(timeStr) {
+            const [hours, minutes] = timeStr.split(':').map(Number);
+            return hours * 60 + minutes;
+        }
+
+        function updateAvailableTimes() {
+            const dateInput = document.getElementById('b-date');
+            const timeSelect = document.getElementById('b-time');
+            if (!dateInput || !timeSelect) return;
+
+            const selectedDate = dateInput.value;
+            if (!selectedDate) {
+                timeSelect.innerHTML = '<option value="">Select Date First...</option>';
+                return;
+            }
+
+            const allSlots = [
+                "10:00", "10:30", "11:00", "11:30", "12:00", 
+                "12:30", "13:00", "13:30", "14:00", "14:30", 
+                "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00"
+            ];
+
+            const existingBookings = getBookedSlots().filter(b => b.date === selectedDate);
+            const bookedMinutesList = existingBookings.map(b => timeToMinutes(b.time));
+
+            const availableSlots = allSlots.filter(slot => {
+                const slotMins = timeToMinutes(slot);
+                // Require AT LEAST a 2-hour (120 min) gap from any existing booking on the same date
+                return !bookedMinutesList.some(bookedMins => Math.abs(slotMins - bookedMins) < 120);
+            });
+
+            timeSelect.innerHTML = '';
+            if (availableSlots.length === 0) {
+                timeSelect.innerHTML = '<option value="">No slots available (2-hr gap required)</option>';
+                return;
+            }
+
+            timeSelect.innerHTML = '<option value="">Select an available time slot...</option>';
+            availableSlots.forEach(slot => {
+                const [h, m] = slot.split(':').map(Number);
+                const period = h >= 12 ? 'PM' : 'AM';
+                const displayH = h > 12 ? h - 12 : (h === 0 ? 12 : h);
+                const formattedTime = `${displayH}:${m === 0 ? '00' : m} ${period}`;
+                
+                const option = document.createElement('option');
+                option.value = slot;
+                option.textContent = formattedTime;
+                timeSelect.appendChild(option);
+            });
+        }
+
+        const pages = {
+            home: `
+                <section class="hero">
+                    <h1>Luxury Nail Care & Professional Training</h1>
+                    <p>Experience the Gold Standard of Aesthetics</p>
+                    <div class="hours-badge" style="background:rgba(255,255,255,0.1); padding:10px 20px; border-radius:50px; border:1px solid rgba(255,255,255,0.2); margin-top:20px;">Opening: <strong>10:00 AM</strong> | Closing: <strong>7:00 PM</strong></div>
+                    <button class="btn" style="margin-top:30px;" onclick="navigateTo('services')">Book Your Session</button>
+                </section>
+                <section class="page-container">
+                    <div class="section-title">
+                        <h2>Welcome to Goldie Aesthetics</h2>
+                        <p style="max-width: 800px; margin: 20px auto; line-height: 1.8; text-align: center;">
+                            Goldie Aesthetics is a modern nail studio dedicated to delivering premium nail services and industry-standard professional training. We specialize in precision, hygiene, and artistry—creating nail enhancements that are not only beautiful but long-lasting and expertly crafted.
+                            <br><br>
+                            Our studio combines luxury with comfort, offering a clean, serene environment where clients can relax and enjoy a refined self-care experience. From classic acrylic sets to advanced gel systems and detailed custom designs, every service is performed with meticulous attention to detail and high-quality products.
+                        </p>
+                    </div>
+                    <div class="card-grid">
+                        <div class="service-card" onclick="navigateTo('services')">
+                            <h3>Luxury Services</h3>
+                            <p>From Classic Acrylics to BIAB and Luxury Pedicures. Browse our menu.</p>
+                        </div>
+                        <div class="service-card" onclick="navigateTo('booking')">
+                            <h3>Secure Booking</h3>
+                            <p>Secure your slot with our mandatory ₦10,000 deposit policy. Quick and easy.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-section" style="margin-top:100px;">
+                        <div class="section-title"><h2>Frequently Asked Questions</h2></div>
+                        <div class="faq-item" onclick="toggleFaq(this)" style="background:white; margin-bottom:10px; border-radius:8px; border:1px solid #eee;">
+                            <div class="faq-question" style="padding:20px; cursor:pointer; font-weight:600;">How do I initiate a formal booking? <span>+</span></div>
+                            <div class="faq-answer" style="padding:0 20px; max-height:0; overflow:hidden; transition:0.3s; background:#fafafa;">
+                                <p style="padding-bottom:20px;">Booking is exclusively processed via our digital portal. To secure a time slot, a mandatory ₦10,000 non-refundable deposit is required to reserve our resources for your session.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item" onclick="toggleFaq(this)" style="background:white; margin-bottom:10px; border-radius:8px; border:1px solid #eee;">
+                            <div class="faq-question" style="padding:20px; cursor:pointer; font-weight:600;">What is the protocol for late arrivals? <span>+</span></div>
+                            <div class="faq-answer" style="padding:0 20px; max-height:0; overflow:hidden; transition:0.3s; background:#fafafa;">
+                                <p style="padding-bottom:20px;">Clients are granted a grace period of 15–20 minutes. Beyond this, a ₦10,000 late fee applies or the appointment may result in cancellation.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item" onclick="toggleFaq(this)" style="background:white; margin-bottom:10px; border-radius:8px; border:1px solid #eee;">
+                            <div class="faq-question">Can you elaborate on the professional training programs at Goldie Academy? <span>+</span></div>
+                            <div class="faq-answer" style="padding:0 20px; max-height:0; overflow:hidden; transition:0.3s; background:#fafafa;">
+                                <p style="padding-bottom:20px;">We offer an 8-week Beginner Intensive and a 2-week Advanced Mastery track, covering anatomy, product chemistry, and artistry.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `,
+            about: `
+                <section class="page-container">
+                    <div class="section-title"><h2>Our Story</h2></div>
+                    <div style="max-width: 900px; margin: 0 auto;">
+                        <img src="https://lh3.googleusercontent.com/d/14Em75dIDlfQXS-mSGfqBGoEguUzbYpZH" style="width:100%; border-radius:15px; margin-bottom:40px;" alt="Studio">
+                        <h3 style="margin-bottom:15px;">A Vision for Excellence</h3>
+                        <p>Founded in 2023, Goldie Aesthetics was created with a clear vision — to elevate nail care standards across the Lagos Mainland through precision, professionalism, and refined artistry.</p>
+                        <br>
+                        <p>Identifying a need for structured, high-quality education within the industry, we established Goldie Academy to cultivate the next generation of skilled nail technicians. Our training programs reflect the same excellence, discipline, and standards that define our studio services.</p>
+                        <br>
+                        <ul style="margin-left:20px; line-height:2;">
+                            <li><strong>Precision:</strong> Meticulously crafted enhancements tailored to you.</li>
+                            <li><strong>Hygiene:</strong> Absolute commitment to clinical sterilization.</li>
+                            <li><strong>Artistry:</strong> Creative luxury for the modern woman.</li>
+                        </ul>
+                    </div>
+                </section>
+            `,
+            training: `
+                <section class="page-container">
+                    <div class="section-title"><h2>Goldie Academy</h2><p>Professional Training Classes</p></div>
+                    <div class="card-grid">
+                        <div class="service-card" style="cursor:default;">
+                            <h3 style="color:var(--gold);">Beginner Intensive Class</h3>
+                            <p style="font-weight:700;">₦250,000 | 8 Weeks</p>
+                            <p style="font-size:0.85rem; margin-top:10px;">The definitive foundation class for aspiring technicians. Covers Anatomy, Prep, Acrylic application, and Professional Standards.</p>
+                            <button class="btn" style="width:100%; margin-top:20px;" onclick="navigateTo('contact')">Enroll Now</button>
+                        </div>
+                        <div class="service-card" style="cursor:default;">
+                            <h3 style="color:var(--gold);">Advanced Mastery Class</h3>
+                            <p style="font-weight:700;">₦150,000 | 2 Weeks</p>
+                            <p style="font-size:0.85rem; margin-top:10px;">Refining the skills of existing techs. Focuses on extreme shaping, high-end artistry, and studio efficiency.</p>
+                            <button class="btn" style="width:100%; margin-top:20px;" onclick="navigateTo('contact')">Enroll Now</button>
+                        </div>
+                    </div>
+                </section>
+            `,
+            gallery: `
+                <section class="page-container">
+                    <div class="section-title"><h2>Our Masterpieces</h2><p>High-precision luxury sets.</p></div>
+                    <div class="gallery-grid">
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1rQTEPHtC5z6WeglU_1AW9BcGpm6KjsNq" alt="Masterpiece 1"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1qG1VTr6jX1pibqwn22bGwsHF2qFV-k7c" alt="Masterpiece 2 (Nail 2)"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1mkpPBkmOFqS4fXz6HyP7OilrYU04rzbl" alt="Masterpiece 3"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1IqdWwCCffrhZ4nCx3hGOJPm42N5m4-wM" alt="Masterpiece 4"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/15mGIVRPapRKxyzGBrxk-4A2UvcY81VZV" alt="Masterpiece 5"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1efDLnMiqbrgwk4DHVP3rAhKv7p3JuzXV" alt="Masterpiece 6"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/17LHyraS7QF1dAsehxkojXRzHA_c_iC5I" alt="Masterpiece 7"></div>
+                        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/d/1Gzw5jWTbzL80bXUoUrPDl_EnMrhRf-zH" alt="Masterpiece 8"></div>
+                    </div>
+                </section>
+            `,
+            services: `
+                <section class="page-container">
+                    <div class="section-title"><h2>Service Menu</h2></div>
+                    <div class="card-grid">
+                        <div class="service-card" onclick="navigateTo('booking')">
+                            <h3>Acrylic Set</h3>
+                            <div class="price-list">
+                                <p><span>Classic Short</span> <span>₦19,500</span></p>
+                                <p><span>Short + Design</span> <span>₦23,000</span></p>
+                                <p><span>Classic Medium</span> <span>₦27,000</span></p>
+                                <p><span>Classic Long</span> <span>₦37,000</span></p>
+                            </div>
+                        </div>
+                        <div class="service-card" onclick="navigateTo('booking')">
+                            <h3>Gel & Builder</h3>
+                            <div class="price-list">
+                                <p><span>Gel-Ex</span> <span>₦17,000</span></p>
+                                <p><span>BIAB Overlay</span> <span>₦20,000</span></p>
+                                <p><span>Builder Gel</span> <span>₦22,000</span></p>
+                                <p><span>Biab Refill</span> <span>₦23,000</span></p>
+                                <p><span>Builder Gel Refill</span> <span>₦25,000</span></p>
+                                <p><span>Biab Soak off</span> <span>₦5,000</span></p>
+                                <p><span>Builder gel soak off</span> <span>₦6,000</span></p>
+                            </div>
+                        </div>
+                        <div class="service-card" onclick="navigateTo('booking')">
+                            <h3>Toes</h3>
+                            <div class="price-list">
+                                <p><span>Gel on Toes</span> <span>₦4,000</span></p>
+                                <p><span>Gel with Extension</span> <span>₦6,000</span></p>
+                                <p><span>Acrylic on Toes</span> <span>₦12,000</span></p>
+                            </div>
+                        </div>
+                        <div class="service-card" onclick="navigateTo('booking')">
+                            <h3>Others</h3>
+                            <div class="price-list">
+                                <p><span>Luxury Pedicure</span> <span>₦10,000</span></p>
+                                <p><span>Manicure</span> <span>₦6,000</span></p>
+                                <p><span>Body Piercing</span> <span>₦10,000</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `,
+            booking: `
+                <section class="page-container">
+                    <div class="section-title">
+                        <h2>Secure Your Appointment</h2>
+                        <p style="color: #d9534f; font-weight: 700; max-width: 700px; margin: 15px auto;">
+                            IMPORTANT: An advance payment of ₦10,000 is mandatory to make a booking and secure your slot.
+                        </p>
+                    </div>
+                    <div id="booking-form-container" style="max-width:800px; margin:0 auto; background:white; padding:40px; border-radius:15px; box-shadow:0 20px 40px rgba(0,0,0,0.05);">
+                        <form onsubmit="handleBookingSubmit(event)">
+                            <div class="form-section-header">Client Particulars</div>
+                            <div class="form-row">
+                                <div><label>Full Name</label><input type="text" name="client_name" id="b-name" placeholder="First Last" required></div>
+                                <div><label>WhatsApp Number</label><input type="tel" name="whatsapp_number" id="b-phone" placeholder="+234..." required></div>
+                            </div>
+                            <label>Email Address</label><input type="email" name="client_email" id="b-email" placeholder="active email for confirmation" required>
+
+                            <div class="form-section-header">Service Selection & Price List</div>
+                            <div id="services-container">
+                                <div class="service-select-group" style="margin-bottom:10px; display:flex; gap:10px; align-items:center;">
+                                    <select name="selected_service" class="b-service-select" required style="margin-bottom:0;">
+                                        <option value="">Select from our price list...</option>
+                                        <optgroup label="Acrylic Sets">
+                                            <option>Acrylic Classic Short — ₦19,500</option>
+                                            <option>Acrylic Short + Design — ₦23,000</option>
+                                            <option>Acrylic Classic Medium — ₦27,000</option>
+                                            <option>Acrylic Classic Long — ₦37,000</option>
+                                        </optgroup>
+                                        <optgroup label="Gel & Systems">
+                                            <option>Gel-Ex Extensions — ₦17,000</option>
+                                            <option>BIAB Overlay — ₦20,000</option>
+                                            <option>Builder Gel — ₦22,000</option>
+                                            <option>BIAB Refill — ₦23,000</option>
+                                            <option>Builder Gel Refill — ₦25,000</option>
+                                            <option>BIAB Soak Off — ₦5,000</option>
+                                            <option>Builder Gel Soak Off — ₦6,000</option>
+                                        </optgroup>
+                                        <optgroup label="Toes & Luxury Care">
+                                            <option>Gel on Toes — ₦4,000</option>
+                                            <option>Gel with Extension (Toes) — ₦6,000</option>
+                                            <option>Acrylic on Toes — ₦12,000</option>
+                                            <option>Luxury Pedicure — ₦10,000</option>
+                                        </optgroup>
+                                        <optgroup label="Specialized Services">
+                                            <option>Professional Manicure — ₦6,000</option>
+                                            <option>Body Piercing — ₦10,000</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="button" class="btn" onclick="addServiceSelect()" style="background:var(--cream); border:1px solid var(--beige); color:var(--black); font-size:0.75rem; padding:8px 16px; margin-bottom:15px; width:auto;">+ Add More Services</button>
+
+                            <div class="form-row">
+                                <div>
+                                    <label>Preferred Date</label>
+                                    <input type="date" name="preferred_date" id="b-date" onchange="updateAvailableTimes()" required>
+                                </div>
+                                <div>
+                                    <label>Preferred Time Slot</label>
+                                    <select name="preferred_time" id="b-time" required>
+                                        <option value="">Select Date First...</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn" style="width:100%; margin-top:20px;">Submit Booking Request</button>
+                        </form>
+                    </div>
+                </section>
+            `,
+            contact: `
+                <section class="page-container">
+                    <div class="section-title"><h2>Get In Touch</h2></div>
+                    <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+                        <div style="background:white; padding:40px; border-radius:10px;">
+                            <h3 style="margin-bottom:20px;">Contact Information</h3>
+                            <p><strong>Address:</strong> No 8 abudu street, Abule Oja Yaba Lagos Nigeria</p>
+                            <p><strong>Phone:</strong> +234 9037489571</p>
+                            <p><strong>Email:</strong> goldienailedit@gmail.com</p>
+                            <br>
+                            <h3 style="margin-bottom:10px;">Social Media</h3>
+                            <p><strong>Instagram:</strong> @goldienailed_it</p>
+                            <p><strong>WhatsApp:</strong> +234 9037489571</p>
+                            <br>
+                            <div class="hours-badge" style="background:var(--cream); padding:10px 20px; border:1px solid var(--beige); font-size:0.8rem; display:inline-block;">Hours: 10:00 AM - 07:00 PM</div>
+                        </div>
+
+                        <div style="background:white; padding:40px; border-radius:10px;">
+                            <form onsubmit="handleContactSubmit(event)">
+                                <label>Name</label><input type="text" name="sender_name" placeholder="Your Name" required>
+                                <label>Email</label><input type="email" name="sender_email" placeholder="active email" required>
+                                <label>Message / Academy Enquiry</label><textarea name="message_content" rows="5" placeholder="How can we help?" required></textarea>
+                                <button type="submit" class="btn" style="width:100%;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 80px; padding: 40px; background: var(--white); border-radius: 10px; border-left: 5px solid var(--beige);">
+                        <h3 style="text-transform: uppercase; letter-spacing: 2px; margin-bottom: 30px; text-align: center;">STUDIO POLICY</h3>
+                        <ul style="list-style: none; max-width: 900px; margin: 0 auto; font-size: 0.95rem; line-height: 2;">
+                            <li>• A non-refundable deposit is required to secure all appointments.</li>
+                            <li>• Arrivals later than 15–20 minutes may incur a ₦10,000 late fee or result in cancellation.</li>
+                            <li>• 24–48 hours’ notice is required for rescheduling. Only one reschedule is permitted. Failure to comply will result in forfeiture of payment.</li>
+                            <li>• No-shows will be charged 100% of the appointment fee.</li>
+                            <li>• No children, pets, or additional guests are allowed to maintain a calm, professional environment.</li>
+                            <li>• Soak-off services attract an additional ₦4,000 fee. Clients booking soak-offs must arrive at least 1 hour before their scheduled appointment time.</li>
+                        </ul>
+                    </div>
+                </section>
+            `
+        };
+
+        function toggleFaq(el) {
+            el.classList.toggle('active');
+            const ans = el.querySelector('.faq-answer');
+            if (ans) {
+                ans.style.maxHeight = el.classList.contains('active') ? ans.scrollHeight + "px" : "0";
+            }
+        }
+
+        async function handleContactSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = "Sending...";
+            try {
+                await fetch("https://formspree.io/f/xeelbzbj", {
+                    method: "POST",
+                    body: new FormData(e.target),
+                    headers: { 'Accept': 'application/json' }
+                });
+                alert("Thank you! Your message has been sent successfully.");
+                e.target.reset();
+            } catch {
+                alert("Communication error. Please check your connection.");
+            } finally {
+                btn.innerText = originalText;
+            }
+        }
+
+        function addServiceSelect() {
+            const container = document.getElementById('services-container');
+            if (!container) return;
+            const group = document.createElement('div');
+            group.className = 'service-select-group';
+            group.style.cssText = 'margin-bottom:10px; display:flex; gap:10px; align-items:center;';
+            group.innerHTML = `
+                <select name="selected_service" class="b-service-select" required style="margin-bottom:0; flex:1;">
+                    <option value="">Select an additional service...</option>
+                    <optgroup label="Acrylic Sets">
+                        <option>Acrylic Classic Short — ₦19,500</option>
+                        <option>Acrylic Short + Design — ₦23,000</option>
+                        <option>Acrylic Classic Medium — ₦27,000</option>
+                        <option>Acrylic Classic Long — ₦37,000</option>
+                    </optgroup>
+                    <optgroup label="Gel & Systems">
+                        <option>Gel-Ex Extensions — ₦17,000</option>
+                        <option>BIAB Overlay — ₦20,000</option>
+                        <option>Builder Gel — ₦22,000</option>
+                        <option>BIAB Refill — ₦23,000</option>
+                        <option>Builder Gel Refill — ₦25,000</option>
+                        <option>BIAB Soak Off — ₦5,000</option>
+                        <option>Builder Gel Soak Off — ₦6,000</option>
+                    </optgroup>
+                    <optgroup label="Toes & Luxury Care">
+                        <option>Gel on Toes — ₦4,000</option>
+                        <option>Gel with Extension (Toes) — ₦6,000</option>
+                        <option>Acrylic on Toes — ₦12,000</option>
+                        <option>Luxury Pedicure — ₦10,000</option>
+                    </optgroup>
+                    <optgroup label="Specialized Services">
+                        <option>Professional Manicure — ₦6,000</option>
+                        <option>Body Piercing — ₦10,000</option>
+                    </optgroup>
+                </select>
+                <button type="button" onclick="removeServiceSelect(this)" style="background:#d9534f; color:white; border:none; border-radius:4px; padding:12px 15px; cursor:pointer; font-weight:bold;">✕</button>
+            `;
+            container.appendChild(group);
+        }
+
+        function removeServiceSelect(btn) {
+            const group = btn.closest('.service-select-group');
+            if (group) group.remove();
+        }
+
+        async function handleBookingSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.innerText = "Processing...";
+            
+            const serviceSelects = document.querySelectorAll('.b-service-select');
+            const selectedServices = Array.from(serviceSelects).map(s => s.value).filter(v => v !== '');
+            const combinedServices = selectedServices.join(' + ');
+
+            const selectedDate = document.getElementById('b-date').value;
+            const selectedTime = document.getElementById('b-time').value;
+
+            // Block selected time slot locally to preserve 2-hr gap
+            saveBookedSlot(selectedDate, selectedTime);
+
+            const [h, m] = selectedTime.split(':').map(Number);
+            const period = h >= 12 ? 'PM' : 'AM';
+            const displayH = h > 12 ? h - 12 : (h === 0 ? 12 : h);
+            const formattedDisplayTime = `${displayH}:${m === 0 ? '00' : m} ${period}`;
+
+            currentBookingData = {
+                name: document.getElementById('b-name').value,
+                service: combinedServices || 'No Service Selected',
+                date: selectedDate,
+                time: formattedDisplayTime,
+                ref: 'GA-' + Math.floor(Math.random() * 1000000)
+            };
+
+            try {
+                await fetch("https://formspree.io/f/xeelbzbj", {
+                    method: "POST",
+                    body: new FormData(e.target),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                const container = document.getElementById('booking-form-container');
+                container.innerHTML = `
+                    <div class="checkout-container">
+                        <div style="background:#f8f9fa; padding:20px; text-align:center; font-weight:700;">Checkout Flow</div>
+                        <div style="padding:30px; text-align:center;">
+                            <div id="timer" style="font-size:1.8rem; color:#d9534f; font-weight:700; margin-bottom:20px;">05:00</div>
+                            <p style="font-size:0.9rem; color:#666; margin-bottom:20px;">Transfer exactly <strong>₦10,000</strong> to secure your slot:</p>
+                            <div class="automated-acc-box" onclick="copyAcc()">
+                                <div style="font-size:0.65rem; letter-spacing:1px; color:#888;">MONIEPOINT ACCOUNT</div>
+                                <div id="acc-num" style="font-size:1.8rem; font-weight:700; margin:5px 0;">6563234934</div>
+                                <div style="font-size:0.8rem; color:var(--gold);">Goldie Aesthetics • Tap to Copy</div>
+                            </div>
+                            <button class="btn" style="width:100%; margin-top:20px;" onclick="showInvoice()">I have made payment</button>
+                        </div>
+                    </div>
+                `;
+                startTimer(300);
+            } catch {
+                alert("Error submitting request. Please check your network.");
+                btn.innerText = "Submit Booking Request";
+            }
+        }
+
+        function startTimer(duration) {
+            let timer = duration;
+            clearInterval(countdownInterval);
+            countdownInterval = setInterval(() => {
+                let min = Math.floor(timer / 60);
+                let sec = timer % 60;
+                const timerEl = document.getElementById('timer');
+                if (timerEl) {
+                    timerEl.innerText = (min < 10 ? "0" : "") + min + ":" + (sec < 10 ? "0" : "") + sec;
+                }
+                if (--timer < 0) clearInterval(countdownInterval);
+            }, 1000);
+        }
+
+        function showInvoice() {
+            clearInterval(countdownInterval);
+            const { name, service, date, time, ref } = currentBookingData;
+            document.getElementById('booking-form-container').innerHTML = `
+                <div class="invoice-box">
+                    <h2 style="text-align:center; color:var(--black);">SUCCESSFUL REQUEST</h2>
+                    <hr style="margin:20px 0; border-top:1px dashed #ddd;">
+                    <p style="margin-bottom:10px;"><strong>Ref:</strong> ${ref}</p>
+                    <p style="margin-bottom:10px;"><strong>Client:</strong> ${name}</p>
+                    <p style="margin-bottom:10px;"><strong>Service:</strong> ${service}</p>
+                    <p style="margin-bottom:10px;"><strong>Time:</strong> ${date} at ${time}</p>
+                    <p style="margin-bottom:20px; font-size:0.8rem;">Status: <span style="color:var(--gold);">Verification Pending</span></p>
+                    <a href="https://wa.me/2349037489571?text=Hi Goldie, I have made payment for my booking. Ref: ${ref}. Name: ${name}." 
+                       target="_blank" class="whatsapp-share-btn">SHARE RECEIPT TO WHATSAPP</a>
+                    <button class="btn" style="width:100%; margin-top:20px; background:var(--cream);" onclick="navigateTo('home')">Back to Home</button>
+                </div>
+            `;
+            window.scrollTo(0, 0);
+        }
+
+        function copyAcc() {
+            const el = document.createElement('textarea');
+            el.value = "6563234934";
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            alert("Account number copied!");
+        }
+
+        function cycleTestimonials() {
+            const popup = document.getElementById('testimonial-popup');
+            const textEl = document.getElementById('popup-text');
+            const authorEl = document.getElementById('popup-author');
+            if (!popup || !textEl) return;
+            popup.classList.remove('active');
+            setTimeout(() => {
+                const item = mainlandTestimonials[testimonialIndex];
+                textEl.innerText = item.text;
+                authorEl.innerText = `— ${item.author}`;
+                popup.classList.add('active');
+                testimonialIndex = (testimonialIndex + 1) % mainlandTestimonials.length;
+            }, 1000);
+        }
+
+        function navigateTo(pageId) {
+            const isHome = (pageId === 'home' || !pageId);
+            let content = pages[pageId] || pages['home'];
+            const mainContentEl = document.getElementById('main-content');
+            
+            // Build the back button if not on Home page
+            if (!isHome) {
+                const backBtnHtml = `
+                    <div class="back-nav-container">
+                        <button class="back-btn" onclick="navigateTo('home')">
+                            ← Back to Home
+                        </button>
+                    </div>
+                `;
+                mainContentEl.innerHTML = backBtnHtml + content;
+            } else {
+                mainContentEl.innerHTML = content;
+            }
+
+            window.scrollTo(0, 0);
+            document.getElementById('mobileOverlay').classList.remove('active');
+            
+            // Set minimum date picker constraint if on booking route
+            if (pageId === 'booking') {
+                const today = new Date().toISOString().split('T')[0];
+                const dateEl = document.getElementById('b-date');
+                if (dateEl) dateEl.setAttribute('min', today);
+            }
+
+            clearInterval(testimonialInterval);
+            if (isHome) {
+                cycleTestimonials();
+                testimonialInterval = setInterval(cycleTestimonials, 10000);
+            } else {
+                const popup = document.getElementById('testimonial-popup');
+                if(popup) popup.classList.remove('active');
+            }
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileOverlay').classList.toggle('active');
+        }
+
+        window.onload = () => navigateTo('home');
+    </script>
+</body>
+</html>
